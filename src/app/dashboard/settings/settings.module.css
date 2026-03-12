@@ -1,0 +1,177 @@
+.container {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+  padding-top: 1rem;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.titleArea h2 {
+  font-size: 1.5rem;
+  margin-bottom: 0.25rem;
+}
+
+.titleArea p {
+  font-size: 0.9rem;
+  opacity: 0.6;
+}
+
+.saveBtn {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 0.8rem 1.5rem;
+  background: var(--primary);
+  color: white;
+  border-radius: 12px;
+  font-weight: 700;
+  transition: var(--transition);
+}
+
+.saveBtn:hover {
+  background: var(--primary-hover);
+  transform: translateY(-2px);
+}
+
+.saved {
+  background: #10b981;
+}
+
+.contentGrid {
+  display: grid;
+  grid-template-columns: 280px 1fr;
+  gap: 2rem;
+  align-items: start;
+}
+
+.tabs {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  padding: 1rem;
+  border-radius: 20px;
+}
+
+.tabBtn {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  padding: 1rem;
+  border-radius: 12px;
+  font-size: 0.95rem;
+  font-weight: 600;
+  opacity: 0.6;
+  text-align: left;
+  transition: var(--transition);
+}
+
+.tabBtn:hover {
+  background: rgba(255, 255, 255, 0.03);
+  opacity: 1;
+}
+
+.active {
+  background: var(--primary);
+  color: white;
+  opacity: 1;
+}
+
+.mainContent {
+  padding: 3rem;
+  border-radius: 24px;
+  min-height: 500px;
+}
+
+.sectionTitle {
+  font-size: 1.25rem;
+  margin-bottom: 2.5rem;
+  color: var(--primary);
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.formGrid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 2rem;
+}
+
+.field, .fieldFull {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.fieldFull {
+  grid-column: 1 / -1;
+}
+
+.field label, .fieldFull label {
+  font-size: 0.85rem;
+  font-weight: 700;
+  opacity: 0.5;
+}
+
+.field input, .fieldFull textarea {
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid var(--glass-border);
+  border-radius: 12px;
+  padding: 1rem;
+  color: white;
+  font-size: 1rem;
+  transition: var(--transition);
+}
+
+.field input:focus, .fieldFull textarea:focus {
+  border-color: var(--primary);
+  background: rgba(255, 255, 255, 0.1);
+  outline: none;
+}
+
+.securityItem {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1.5rem;
+  background: rgba(255, 255, 255, 0.03);
+  border-radius: 16px;
+  border: 1px solid var(--glass-border);
+}
+
+.secInfo strong {
+  display: block;
+  margin-bottom: 0.25rem;
+}
+
+.secInfo p {
+  font-size: 0.85rem;
+  opacity: 0.5;
+}
+
+.actionBtnSec {
+  padding: 0.6rem 1.2rem;
+  background: rgba(212, 175, 55, 0.1);
+  color: var(--accent);
+  border: 1px solid var(--accent);
+  border-radius: 8px;
+  font-weight: 700;
+  transition: var(--transition);
+}
+
+.divider {
+  height: 1px;
+  background: var(--glass-border);
+  margin: 3rem 0;
+}
+
+@media (max-width: 1024px) {
+  .contentGrid {
+    grid-template-columns: 1fr;
+  }
+}

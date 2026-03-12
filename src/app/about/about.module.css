@@ -1,0 +1,286 @@
+.main {
+  padding-top: 100px;
+  min-height: 100vh;
+}
+
+.hero {
+  padding: 100px 0;
+  text-align: center;
+}
+
+.title {
+  font-size: clamp(2.5rem, 6vw, 4.5rem);
+  margin-bottom: 1.5rem;
+}
+
+.subtitle {
+  font-size: 1.2rem;
+  opacity: 0.6;
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.storyGrid {
+  display: grid;
+  grid-template-columns: 1.5fr 1fr;
+  gap: 4rem;
+  align-items: center;
+}
+
+@media (max-width: 1024px) {
+  .storyGrid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.sectionHeader {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  margin-bottom: 2rem;
+}
+
+.sectionIcon {
+  color: var(--primary);
+}
+
+.sectionHeader span {
+  font-weight: 800;
+  text-transform: uppercase;
+  color: var(--accent);
+  letter-spacing: 2px;
+  font-size: 0.85rem;
+}
+
+.sectionHeader h2 {
+  font-size: 2.5rem;
+}
+
+.storyText p {
+  font-size: 1.1rem;
+  line-height: 1.8;
+  opacity: 0.7;
+  margin-bottom: 1.5rem;
+}
+
+.quoteCard {
+  background: rgba(0, 119, 190, 0.05);
+  padding: 2.5rem;
+  border-left: 4px solid var(--primary);
+  border-radius: 0 20px 20px 0;
+  margin: 3rem 0;
+}
+
+.quoteCard p {
+  font-size: 1.2rem;
+  font-style: italic;
+  font-weight: 500;
+  margin-bottom: 1rem;
+  color: white;
+}
+
+.quoteCard strong {
+  color: var(--primary);
+}
+
+.storyStats {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1.5rem;
+}
+
+.statCard {
+  padding: 2.5rem;
+  text-align: center;
+  border-radius: 24px;
+}
+
+.statCard h3 {
+  font-size: 2.5rem;
+  color: var(--primary);
+  margin-bottom: 0.5rem;
+}
+
+.statCard p {
+  font-size: 0.9rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  opacity: 0.5;
+}
+
+.missionVision {
+  margin: 60px 0;
+  border: none !important;
+}
+
+.mvGrid {
+  display: flex;
+  align-items: center;
+  gap: 4rem;
+  padding: 4rem 0;
+}
+
+@media (max-width: 768px) {
+  .mvGrid {
+    flex-direction: column;
+    text-align: center;
+  }
+}
+
+.mvItem {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  align-items: inherit;
+}
+
+.mvIcon {
+  color: var(--primary);
+}
+
+.mvItem h3 {
+  font-size: 1.8rem;
+}
+
+.mvItem p {
+  font-size: 1.1rem;
+  opacity: 0.7;
+  line-height: 1.6;
+}
+
+.mvDivider {
+  width: 1px;
+  height: 100px;
+  background: var(--glass-border);
+}
+
+.centerHeader {
+  text-align: center;
+  margin-bottom: 4rem;
+}
+
+.centerHeader span {
+  font-weight: 800;
+  text-transform: uppercase;
+  color: var(--accent);
+  letter-spacing: 2px;
+}
+
+.centerHeader h2 {
+  font-size: 2.8rem;
+  margin: 0.5rem 0 1rem;
+}
+
+.centerHeader p {
+  opacity: 0.6;
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.teamGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 2rem;
+}
+
+.teamCard {
+  text-align: center;
+  padding: 2.5rem;
+  border-radius: 24px;
+  transition: var(--transition);
+}
+
+.teamCard:hover {
+  transform: translateY(-10px);
+  border-color: var(--primary);
+}
+
+.teamImg {
+  width: 120px;
+  height: 120px;
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: 50%;
+  margin: 0 auto 1.5rem;
+  border: 2px solid var(--glass-border);
+}
+
+.teamCard h4 {
+  font-size: 1.25rem;
+  margin-bottom: 0.5rem;
+}
+
+.teamCard span {
+  font-size: 0.9rem;
+  opacity: 0.5;
+}
+
+.presenceBox {
+  display: grid;
+  grid-template-columns: 1fr 1.5fr;
+  background: var(--secondary);
+  border-radius: 40px;
+  overflow: hidden;
+  align-items: center;
+}
+
+@media (max-width: 1024px) {
+  .presenceBox {
+    grid-template-columns: 1fr;
+  }
+}
+
+.presenceInfo {
+  padding: 4rem;
+}
+
+.presenceIcon {
+  color: var(--primary);
+  margin-bottom: 1.5rem;
+}
+
+.presenceInfo h2 {
+  font-size: 2.5rem;
+  margin-bottom: 1.5rem;
+}
+
+.presenceInfo p {
+  opacity: 0.6;
+  line-height: 1.7;
+  font-size: 1.1rem;
+  margin-bottom: 2rem;
+}
+
+.addressBox {
+  background: rgba(255, 255, 255, 0.05);
+  padding: 2rem;
+  border-radius: 20px;
+}
+
+.addressBox strong {
+  display: block;
+  margin-bottom: 0.5rem;
+  color: var(--primary);
+}
+
+.mapPlaceholder {
+  height: 500px;
+  background: rgba(0, 0, 0, 0.2);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.mapInner {
+  font-weight: 800;
+  letter-spacing: 2px;
+  opacity: 0.2;
+}
+
+.footer {
+  padding: 40px 0;
+  text-align: center;
+  border-top: 1px solid var(--glass-border);
+  margin-top: 80px;
+}
